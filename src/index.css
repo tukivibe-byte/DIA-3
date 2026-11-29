@@ -1,0 +1,157 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #0d101b;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior: none;
+  }
+}
+
+.font-display {
+  font-family: "Cinzel", Georgia, serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.game-hud-root {
+  padding-top: max(0.5rem, env(safe-area-inset-top));
+}
+
+@media (max-width: 768px), (orientation: landscape) and (max-height: 500px) {
+  .game-hud-root {
+    padding-left: 0.375rem;
+    padding-right: 0.375rem;
+    padding-top: max(0.25rem, env(safe-area-inset-top));
+  }
+  .game-hud-root .hud-col {
+    gap: 0.125rem;
+  }
+  .game-hud-root .hud-card,
+  .game-hud-root .hud-card-sub,
+  .game-hud-root .hud-progress-card,
+  .game-hud-root .hud-action-btn {
+    background-color: rgba(9, 12, 21, 0.45);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.28);
+  }
+  .game-hud-root .hud-card {
+    padding: 0.125rem 0.375rem;
+    gap: 0.25rem;
+    border-radius: 0.5rem;
+  }
+  .game-hud-root .hud-card-sub {
+    padding: 0.125rem 0.375rem;
+    gap: 0.25rem;
+    font-size: 9px;
+    line-height: 1.1;
+    border-radius: 0.375rem;
+  }
+  .game-hud-root .hud-hearts {
+    gap: 0.125rem;
+  }
+  .game-hud-root .hud-heart-icon {
+    width: 0.75rem;
+    height: 0.75rem;
+  }
+  .game-hud-root .hud-mini-icon {
+    width: 0.625rem;
+    height: 0.625rem;
+  }
+  .game-hud-root .hud-mini-bar {
+    height: 0.25rem;
+    width: 1.5rem;
+  }
+  .game-hud-root .hud-gab-bar {
+    height: 0.25rem;
+    width: 1.75rem;
+  }
+  .game-hud-root .hud-spec-item {
+    gap: 0.125rem;
+    padding-left: 0.25rem;
+  }
+  .game-hud-root .hud-spec-bar {
+    height: 0.25rem;
+    width: 1rem;
+  }
+  .game-hud-root .hud-desktop-only {
+    display: none;
+  }
+  .game-hud-root .hud-mobile-label {
+    display: inline;
+  }
+  .game-hud-root .hud-progress-card {
+    padding: 0.125rem 0.5rem;
+    border-radius: 0.5rem;
+  }
+  .game-hud-root .hud-progress-text {
+    font-size: 10px;
+    line-height: 1.15;
+    gap: 0.25rem;
+  }
+  .game-hud-root .hud-zone-name {
+    max-width: 78px;
+  }
+  .game-hud-root .hud-progress-bar {
+    margin-top: 0.125rem;
+    height: 0.25rem;
+    width: 4rem;
+  }
+  .game-hud-root .hud-actions {
+    gap: 0.25rem;
+  }
+  .game-hud-root .hud-action-btn {
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 0.5rem;
+  }
+  .game-hud-root .hud-action-icon {
+    width: 0.75rem;
+    height: 0.75rem;
+  }
+  .game-hud-root .hud-boss-card {
+    margin-top: 0.25rem;
+    max-width: 235px;
+    padding: 0.25rem 0.5rem;
+    background-color: rgba(9, 12, 21, 0.5);
+    border-radius: 0.5rem;
+  }
+  .game-hud-root .hud-boss-header {
+    font-size: 10px;
+    line-height: 1.15;
+    gap: 0.25rem;
+  }
+  .game-hud-root .hud-rage-badge {
+    font-size: 8px;
+    padding: 0 0.25rem;
+  }
+  .game-hud-root .hud-boss-bar {
+    margin-top: 0.125rem;
+    height: 0.375rem;
+  }
+  .game-hud-root .hud-boss-alert {
+    margin-top: 0.125rem;
+    font-size: 9px;
+    line-height: 1.1;
+  }
+  .game-hud-root .hud-portal-banner {
+    margin-top: 0.25rem;
+    padding: 0.125rem 0.5rem;
+    background-color: rgba(9, 12, 21, 0.5);
+    border-radius: 0.5rem;
+  }
+  .game-hud-root .hud-portal-text {
+    font-size: 10px;
+    line-height: 1.15;
+    gap: 0.25rem;
+  }
+}

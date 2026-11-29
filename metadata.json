@@ -1,0 +1,6 @@
+{
+  "name": "El Sendero de Adviento: Lesly y Gabriel",
+  "description": "Aventura 2D medieval de fantasía y cuento de hadas con Lesly, Gabriel y Carbón a través de cinco reinos encantados hasta la victoria final.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

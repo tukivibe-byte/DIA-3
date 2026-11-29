@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "El Sendero de Adviento: Lesly y Gabriel",
+  "short_name": "Adviento",
+  "description": "Aventura 2D medieval de fantasía y cuento de hadas con Lesly, Gabriel y Carbón.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0D101B",
+  "background_color": "#0D101B",
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
